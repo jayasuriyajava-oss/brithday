@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday ❤️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(#ffdde1, #ee9ca7);
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 20px;
+      background: #ff4b5c;
+      color: white;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    .photos img {
+      width: 100%;
+      border-radius: 15px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Happy Birthday 🎉❤️</h1>
+    <p>
+      jasmin kozhandha💫  
+      May your smile always stay the same and  
+      your dreams come true.  
+      Thank you for being you 💕
+    </p>
+     
+    <button onclick="showSurprise()">Your Surprise 🎁</button>
+
+    <div class="photos" id="photos" style="display:none;">
+      <h3>Our Memories 📸</h3>
+      <img src="photo1.jpg">
+      <img src="photo2.jpg">
+      <img src="photo3.jpg">
+    </div>
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById("photos").style.display = "block";
+    }
+  </script>
+    
